@@ -1,0 +1,15 @@
+SELLMOD KINGMC - BUILD GITHUB ACTIONS
+
+1. Giải nén toàn bộ ZIP này.
+2. Đưa TOÀN BỘ nội dung bên trong thư mục SellMod-KingMC-ready lên thư mục gốc repository GitHub (không tải ZIP lồng vào repository).
+3. Đảm bảo các đường dẫn sau nằm ngay ở gốc repository:
+   - gradlew
+   - settings.gradle
+   - build.gradle
+   - versions/1.21.11/gradle.properties
+   - .github/workflows/build.yml
+4. Commit/push lên nhánh main hoặc master, hoặc vào Actions chạy workflow thủ công.
+5. Khi build thành công, tải artifact SellMod-KingMC-Fabric-1.21.11 trong trang Actions.
+
+LƯU Ý VỀ /order:
+Trong KINGMC_VI.md, /order hiện mới được xác nhận là lệnh server mở GUI kho đơn. Bản nguồn chưa có logic tự nhận diện/chọn đơn trong GUI này. Cần ảnh/video GUI /order thực tế (các trang, nút, lore, thao tác chọn/nhận) để triển khai an toàn, tránh click nhầm vật phẩm.

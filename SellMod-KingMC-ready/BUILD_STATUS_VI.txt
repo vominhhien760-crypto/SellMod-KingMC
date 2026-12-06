@@ -1,0 +1,21 @@
+TRẠNG THÁI BẢN NGUỒN SELLMod-KingMC
+
+Đã có trong mã nguồn:
+- SellMod bán qua GUI server theo chế độ Sell on Close / Sell Through Button.
+- Theo dõi giới hạn tối đa 15 đơn /ah sell và thông báo khi có giao dịch.
+- Lệnh /sellmod listings <0-15> và /sellmod status.
+
+Chưa có trong mã nguồn hiện tại:
+- Tự động đọc đơn /order, tự mở kho, nhận diện vật phẩm yêu cầu, tìm đúng vật phẩm trong kho và giao đơn.
+- Tự động tìm/mua vật phẩm trên /ah theo bộ lọc và ngân sách.
+- Tự động đăng bán /ah sell theo giá do người dùng cấu hình hoặc theo dữ liệu thị trường.
+
+Các tính năng chưa có không được bật giả lập hoặc gửi lệnh tự động. Ảnh được cung cấp chỉ thể hiện một phần GUI /order và một giao dịch bán; chưa có đủ thông tin để xác định giao diện tìm/mua trên /ah, cách mở kho chứa, quy tắc định giá, cũng như hành vi xác nhận. Cần thử nghiệm trong server để triển khai chính xác và tránh mua/bán nhầm.
+
+Build:
+- Minecraft Fabric 1.21.11
+- Java 21
+- ./gradlew :1.21.11:build --no-daemon
+- Artifact: versions/1.21.11/build/libs/sellmod_v2.1.0-1.21.11.jar
+
+Workflow GitHub Actions đã được cấu hình để build trực tiếp từ repository (không yêu cầu ZIP mã nguồn lồng bên trong).
